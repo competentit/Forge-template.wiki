@@ -490,4 +490,5 @@ But most importantly: know when to be inconsistent – sometimes the coding stan
  >>  function foo() public {}
  >>}
  >> ```
+
  > [color=orange]
